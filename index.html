@@ -20,8 +20,22 @@ h2{text-align:center;color:#00ffcc}
 <br>
 <input id="q" placeholder="Yahan likho...">
 <button id="btn">Bhejo</button>
-<script>
-const API_KEY ="AQ.Ab8RN6L6SIfXEW1xVUdG7sEB0kdhMInBQEyK2IklHPRs_E8w4g"
+<script>curl "https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent" \
+  -H 'Content-Type: application/json' \
+  -H 'X-goog-api-key: AQ.Ab8RN6JVWt3ZUpuA10UyxRF-q2HUSnokF1utFW1b65rIS9aBbg' \
+  -X POST \
+  -d '{
+    "contents": [
+      {
+        "parts": [
+          {
+            "text": "Explain how AI works in a few words"
+          }
+        ]
+      }
+    ]
+  }'
+const API_KEY = 
 document.getElementById("btn").addEventListener("click", async function(){
   let input = document.getElementById("q");
   let text = input.value.trim();
